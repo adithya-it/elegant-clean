@@ -3005,3 +3005,39 @@ main:has(.shots) .two-columns img.photo {
   object-fit: cover;
   justify-self: center;
 }
+
+.hero {
+  text-align: center;
+}
+
+.hero::before {
+  background: linear-gradient(rgba(10, 23, 22, 0.72), rgba(15, 56, 54, 0.8));
+}
+
+.hero-text {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero p {
+  font-size: 20px;
+  color: white;
+  max-width: 860px;
+  margin: 22px auto 12px;
+}
+
+.hero .slide .button {
+  margin-top: 14px;
+}
+
+.slide-buttons,
+.progress {
+  left: 50%;
+  transform: translateX(-50%);
+}
